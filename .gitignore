@@ -1,0 +1,14 @@
+# 1. 虚机与缓存 (不要传到 GitHub)
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 2. 运行时产物 (业务数据，只留在本地)
+logs/
+output/
+
+# 3. 配置文件 (核心隔离)
+config.yaml
+local_config.yaml
+.env

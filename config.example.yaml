@@ -1,0 +1,32 @@
+api:
+  # 地理编码服务商: amap（高德）
+  provider: amap
+  # 高德 Web 服务 API Key，申请地址: https://lbs.amap.com/
+  amap_key: "your_amap_api_key_here"
+
+paths:
+  image: "input/"
+  locations: "input/locations.txt"
+  output: "output/"
+  font: "C:/Windows/Fonts/simhei.ttf"
+
+watermark:
+  # 水印文字不透明度 0.0~1.0
+  opacity: 1.0
+  # 水印颜色 [R, G, B]
+  font_color: [255, 223, 0]
+  # 描边颜色 [R, G, B]
+  stroke_color: [0, 0, 0]
+  # 描边宽度（像素）
+  stroke_width: 8
+
+output:
+  format: JPEG
+  # JPEG 输出质量 0~95
+  quality: 95
+  # 同名文件是否覆盖
+  overwrite: true
+
+logging:
+  level: INFO
+  dir: "logs/"
